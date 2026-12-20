@@ -523,6 +523,10 @@ bearer-token on MCP + a single-password prompt on noVNC (see
 for `localhost` in two commands:
 
 ```bash
+# Install mkcert (macOS / Linux with Homebrew; other platforms: see the mkcert README)
+brew install mkcert
+brew install nss   # only if you use Firefox — mkcert needs certutil to trust its CA there
+
 # Issue a locally-trusted cert (first time only — installs a local CA in your trust store)
 mkcert -install
 mkdir -p tls
